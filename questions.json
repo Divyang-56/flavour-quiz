@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "The Maillard reaction, which produces brown pigments and roasted flavours, primarily occurs between which two components?",
+    "options": ["Amino acids and reducing sugars", "Fatty acids and glycerol", "Organic acids and alcohols", "Vitamins and minerals"],
+    "answer": "Amino acids and reducing sugars",
+    "explanation": "The Maillard reaction is a non-enzymatic browning reaction between the carbonyl group of a reducing sugar and the amino group of an amino acid, peptide, or protein."
+  },
+  {
+    "id": 2,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "During the Maillard reaction, the initial condensation product formed is a Schiff base, which subsequently cyclizes to form which key flavour precursor?",
+    "options": ["Amadori product", "Heyns product", "Strecker aldehyde", "Pyrazine"],
+    "answer": "Amadori product",
+    "explanation": "For aldose sugars, the stable 1-amino-1-deoxy-2-ketose formed is called the Amadori product. For ketoses (like fructose), it is the Heyns product."
+  },
+  {
+    "id": 3,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "The Strecker degradation involves the oxidative deamination and decarboxylation of an amino acid by a dicarbonyl compound, yielding an aldehyde and which specific compound?",
+    "options": ["Aminoketone", "Pyrazine", "Furan", "Sulfur dioxide"],
+    "answer": "Aminoketone",
+    "explanation": "Strecker degradation yields an aldehyde (Strecker aldehyde), CO2, and an alpha-aminoketone, which are crucial for flavours like the malty note from leucine."
+  },
+  {
+    "id": 4,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "The flavour compound 'diacetyl' (2,3-butanedione), responsible for a buttery aroma, is a product of the degradation of which amino acid?",
+    "options": ["Leucine", "Isoleucine", "Valine", "Alanine"],
+    "answer": "Valine",
+    "explanation": "Diacetyl is an alpha-diketone formed from the degradation of the amino acid valine, or via citrate metabolism by lactic acid bacteria."
+  },
+  {
+    "id": 5,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "In flavour chemistry, what does the term 'Odour Activity Value' (OAV) represent?",
+    "options": ["The total concentration of volatile compounds in a food", "The ratio of the concentration of a compound to its odour threshold", "The time it takes for an odour to evaporate", "The intensity of a colour in a beverage"],
+    "answer": "The ratio of the concentration of a compound to its odour threshold",
+    "explanation": "OAV = Concentration / Odour Threshold. An OAV > 1 generally means the compound contributes significantly to the overall aroma profile."
+  },
+  {
+    "id": 6,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "Which analytical technique is considered the 'gold standard' for separating and identifying volatile flavour compounds in complex food matrices?",
+    "options": ["NMR Spectroscopy", "Gas Chromatography-Mass Spectrometry (GC-MS)", "UV-Vis Spectrophotometry", "Atomic Absorption Spectroscopy"],
+    "answer": "Gas Chromatography-Mass Spectrometry (GC-MS)",
+    "explanation": "GC separates the volatiles based on boiling point and polarity, while MS acts as a highly sensitive detector for structural identification."
+  },
+  {
+    "id": 7,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "GC-Olfactometry (GC-O) is a specialized technique used in flavour analysis that combines gas chromatography with:",
+    "options": ["A mass spectrometer", "A flame ionization detector", "The human nose (sensory evaluation)", "An electron capture detector"],
+    "answer": "The human nose (sensory evaluation)",
+    "explanation": "GC-O involves splitting the GC effluent, sending half to a detector (like FID or MS) and half to a sniffing port where a trained assessor smells the compounds."
+  },
+  {
+    "id": 8,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "Which of the following is a 'key food odorant' in freshly brewed coffee and is formed by the Maillard reaction?",
+    "options": ["2-Furfurylthiol", "Hexanal", "Cis-3-hexenol", "Limonene"],
+    "answer": "2-Furfurylthiol",
+    "explanation": "2-Furfurylthiol is an extremely potent odorant with a roasted, coffee-like aroma, having one of the lowest odour thresholds in food."
+  },
+  {
+    "id": 9,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "The characteristic 'green, grassy' aroma of freshly cut fruits and vegetables (like tomatoes and apples) is primarily derived from the enzymatic breakdown of lipids via the:",
+    "options": ["Lipoxygenase (LOX) pathway", "Glycolysis pathway", "Maillard pathway", "Strecker pathway"],
+    "answer": "Lipoxygenase (LOX) pathway",
+    "explanation": "The LOX pathway oxidizes polyunsaturated fatty acids (like linoleic acid) into hydroperoxides, which are cleaved into C6 aldehydes and alcohols."
+  },
+  {
+    "id": 10,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "In the Lipoxygenase pathway, which compound is responsible for the intense 'green, grassy' note in tomato and is subsequently converted to cis-3-hexenol?",
+    "options": ["Hexanal", "Hexanol", "Methanol", "Acetaldehyde"],
+    "answer": "Hexanal",
+    "explanation": "Hexanal is the primary C6 aldehyde produced from linoleic acid, providing a strong green note. It can be enzymatically reduced to hexanol or isomerized to cis-3-hexenol."
+  },
+  {
+    "id": 11,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "Solid Phase Microextraction (SPME) is a widely used technique for flavour analysis because it:",
+    "options": ["Requires large amounts of solvent", "Is a solvent-free, rapid extraction method that concentrates volatiles", "Destroys the food sample completely", "Only detects non-volatile compounds"],
+    "answer": "Is a solvent-free, rapid extraction method that concentrates volatiles",
+    "explanation": "SPME uses a fiber coated with a polymer to adsorb volatiles directly from the headspace or liquid sample, eliminating the need for organic solvents."
+  },
+  {
+    "id": 12,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "Which of the following amino acids is the precursor for the formation of the 'malty, chocolate' flavor notes due to its Strecker aldehyde (3-methylbutanal)?",
+    "options": ["Leucine", "Cysteine", "Methionine", "Proline"],
+    "answer": "Leucine",
+    "explanation": "Leucine degrades into 3-methylbutanal (isovaleraldehyde), which has a strong malty/chocolate odour."
+  },
+  {
+    "id": 13,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "The amino acid Methionine is a precursor for which off-flavour compound (Strecker aldehyde) often associated with cooked vegetables?",
+    "options": ["Methional", "Acetaldehyde", "Propanal", "Butanal"],
+    "answer": "Methional",
+    "explanation": "Methional (3-(methylthio)propanal) is formed from methionine and has a characteristic boiled potato/cooked vegetable aroma."
+  },
+  {
+    "id": 14,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "What is a 'flavour threshold'?",
+    "options": ["The maximum amount of flavour allowed by law", "The minimum concentration at which a compound can be detected by the human senses", "The boiling point of a flavour compound", "The level at which a compound becomes toxic"],
+    "answer": "The minimum concentration at which a compound can be detected by the human senses",
+    "explanation": "The threshold can be an absolute detection threshold (just noticeable) or a recognition threshold (identified as a specific smell/taste)."
+  },
+  {
+    "id": 15,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "Which class of volatile compounds is primarily responsible for the 'citrus' aroma notes in beverages?",
+    "options": ["Terpenes (e.g., Limonene)", "Pyrazines", "Thiols", "Lactones"],
+    "answer": "Terpenes (e.g., Limonene)",
+    "explanation": "Terpenes like limonene, myrcene, and pinene are the dominant volatiles in citrus peel and juice, providing characteristic citrus notes."
+  },
+  {
+    "id": 16,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "In the context of flavour analysis, what is 'Aroma Extract Dilution Analysis' (AEDA) used for?",
+    "options": ["To extract color from food", "To rank the odour potency of volatile compounds in a food extract", "To measure the sweetness of a beverage", "To analyze protein structure"],
+    "answer": "To rank the odour potency of volatile compounds in a food extract",
+    "explanation": "AEDA involves stepwise dilution of an extract and sniffing by GC-O until no odour is detected. The highest dilution factor (FD factor) indicates the most potent odorants."
+  },
+  {
+    "id": 17,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "Which Maillard reaction products are responsible for the classic 'roasted, nutty, and earthy' aroma of toasted bread and coffee?",
+    "options": ["Pyrazines", "Esters", "Alcohols", "Terpenes"],
+    "answer": "Pyrazines",
+    "explanation": "Pyrazines are nitrogen-containing heterocyclic compounds formed during the later stages of the Maillard reaction, providing nutty and roasted notes."
+  },
+  {
+    "id": 18,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "What is the role of 'flavour precursors'?",
+    "options": ["They are the final volatile compounds", "They are non-volatile compounds that can be converted to volatile flavour compounds via enzymes or processing", "They are synthetic additives", "They are colorants"],
+    "answer": "They are non-volatile compounds that can be converted to volatile flavour compounds via enzymes or processing",
+    "explanation": "Precursors (like fatty acids, amino acids, and glycosides) are tasteless or odourless until they are cleaved or reacted (e.g., via heat or enzymes) to release flavour."
+  },
+  {
+    "id": 19,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "Which technique is commonly used to isolate volatile compounds from a food matrix using a stream of inert gas passed through the sample?",
+    "options": ["Purge and Trap (P&T)", "Liquid-liquid extraction", "Soxhlet extraction", "Centrifugation"],
+    "answer": "Purge and Trap (P&T)",
+    "explanation": "P&T uses an inert gas (like Helium or Nitrogen) to purge volatiles from the sample, trapping them on an adsorbent column for later desorption into a GC."
+  },
+  {
+    "id": 20,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "The 'Michaelis-Menten' kinetics in the context of flavour generation usually describes:",
+    "options": ["Non-enzymatic browning", "Enzymatic release of flavour compounds (e.g., from precursors)", "Lipid oxidation", "Thermal degradation"],
+    "answer": "Enzymatic release of flavour compounds (e.g., from precursors)",
+    "explanation": "Enzyme-catalyzed reactions, such as the release of vanillin from glucovanillin by beta-glucosidase in vanilla beans, follow Michaelis-Menten kinetics."
+  },
+  {
+    "id": 21,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "Which of the following is a precursor to the formation of the intense 'garlic/onion' odours when these vegetables are crushed?",
+    "options": ["S-methyl cysteine sulfoxide", "Glucose", "Triglycerides", "Pectin"],
+    "answer": "S-methyl cysteine sulfoxide",
+    "explanation": "Crushing garlic/onion allows the enzyme alliinase to act on S-alk(en)yl cysteine sulfoxides to produce volatile thiosulfinates (like allicin)."
+  },
+  {
+    "id": 22,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "In quantitative flavour analysis, what is 'Isotope Dilution Assay' (IDA) used for?",
+    "options": ["Measuring the isotopic mass of a molecule", "Accurately quantifying flavour compounds using a stable isotope-labeled internal standard", "Determining the age of a food", "Measuring pH"],
+    "answer": "Accurately quantifying flavour compounds using a stable isotope-labeled internal standard",
+    "explanation": "By adding a known amount of a stable isotope-labeled version of the target compound, IDA corrects for any losses during extraction and analysis, providing highly accurate quantification."
+  },
+  {
+    "id": 23,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "The 'beany' off-flavour in soy milk and other legumes is primarily caused by the action of which enzyme?",
+    "options": ["Lipoxygenase", "Amylase", "Protease", "Pectinase"],
+    "answer": "Lipoxygenase",
+    "explanation": "Lipoxygenase oxidizes soy lipids to produce C6 aldehydes and alcohols (like hexanal), which cause the undesirable beany/green flavour."
+  },
+  {
+    "id": 24,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "Which analytical detector is highly sensitive to nitrogen- or phosphorus-containing compounds, making it useful for analyzing specific Maillard flavour compounds like pyrazines?",
+    "options": ["NPD (Nitrogen Phosphorus Detector)", "FID (Flame Ionization Detector)", "ECD (Electron Capture Detector)", "TCD (Thermal Conductivity Detector)"],
+    "answer": "NPD (Nitrogen Phosphorus Detector)",
+    "explanation": "NPD is highly selective and sensitive towards compounds containing nitrogen (like pyrazines) or phosphorus."
+  },
+  {
+    "id": 25,
+    "section": "A - Flavour Precursors & Analysis",
+    "question": "During the fermentation of cocoa beans, which precursors are formed that later react during roasting to create the classic chocolate flavour?",
+    "options": ["Free amino acids and reducing sugars", "Lactic acid and acetic acid", "Volatile fatty acids", "Terpenes"],
+    "answer": "Free amino acids and reducing sugars",
+    "explanation": "During fermentation, proteases break down proteins into peptides and amino acids, and sucrase breaks down sucrose. These act as Maillard precursors during roasting."
+  },
+  {
+    "id": 26,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "Bread staling is primarily a physical and chemical process. Which mechanism is considered the main cause of crumb firming?",
+    "options": ["Starch retrogradation", "Moisture loss", "Protein denaturation", "Lipid oxidation"],
+    "answer": "Starch retrogradation",
+    "explanation": "During staling, gelatinized starch molecules (amylose and amylopectin) re-crystallize (retrograde), causing the crumb to firm up and lose its soft texture."
+  },
+  {
+    "id": 27,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "Stable isotopes are used in flavour research primarily to:",
+    "options": ["Make food radioactive", "Trace reaction pathways and confirm the origin of flavour compounds", "Increase the shelf life of food", "Add colour to beverages"],
+    "answer": "Trace reaction pathways and confirm the origin of flavour compounds",
+    "explanation": "Stable isotopes like 13C, 15N, 18O, and 2H act as tracers to track how precursors transform into flavour compounds during processing or staling."
+  },
+  {
+    "id": 28,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "To characterize the staling of bread using stable isotopes, researchers often use water labeled with which isotope to track moisture migration?",
+    "options": ["Deuterium (2H or D)", "Carbon-14 (14C)", "Phosphorus-32 (32P)", "Iodine-131 (131I)"],
+    "answer": "Deuterium (2H or D)",
+    "explanation": "Deuterium (D2O) is a stable heavy isotope of hydrogen used in NMR studies to track water mobility and moisture migration between the crust and crumb during staling."
+  },
+  {
+    "id": 29,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "The staling of beer or other beverages (flavour staling, as opposed to bread staling) is often caused by the degradation of iso-alpha acids or the oxidative breakdown of lipids, leading to the formation of:",
+    "options": ["Trans-2-nonenal (cardboard flavour)", "Diacetyl (buttery flavour)", "Ethyl acetate (fruity flavour)", "Limonene (citrus flavour)"],
+    "answer": "Trans-2-nonenal (cardboard flavour)",
+    "explanation": "Trans-2-nonenal is a classic off-flavour in stale beer, produced by the oxidation of lipids or the degradation of higher alcohols."
+  },
+  {
+    "id": 30,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "In flavour research, the analysis of the Carbon-13 (13C) isotope ratio in volatile compounds can help determine:",
+    "options": ["The temperature at which the food was cooked", "Whether a flavour is natural or synthetic (origin authentication)", "The exact age of the food", "The microbial load"],
+    "answer": "Whether a flavour is natural or synthetic (origin authentication)",
+    "explanation": "Plants and microorganisms fractionate carbon isotopes differently. Synthetic compounds usually have different 13C/12C ratios than natural extracts, allowing authentication via Isotope Ratio Mass Spectrometry (IRMS)."
+  },
+  {
+    "id": 31,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "Which stable isotope is particularly useful for tracing the Maillard reaction because it can follow the rearrangement of the sugar molecule?",
+    "options": ["Carbon-13", "Oxygen-18", "Nitrogen-15", "Sulfur-34"],
+    "answer": "Carbon-13",
+    "explanation": "13C-labeled sugars (like 13C-glucose) are used to track the specific carbon atoms that end up in flavour compounds like pyrazines and furans."
+  },
+  {
+    "id": 32,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "The addition of the enzyme alpha-amylase to bread dough delays staling by:",
+    "options": ["Producing dextrins that interfere with starch retrogradation", "Preventing moisture loss", "Killing spoilage bacteria", "Adding a strong flavour"],
+    "answer": "Producing dextrins that interfere with starch retrogradation",
+    "explanation": "Alpha-amylase hydrolyzes starch into smaller dextrins, which disrupt the crystalline structure of retrograding amylopectin, keeping the bread softer for longer."
+  },
+  {
+    "id": 33,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "What is the primary volatile compound responsible for the 'stale' flavour in aged milk powder?",
+    "options": ["Hexanal (from lipid oxidation)", "Diacetyl", "Lactic acid", "Acetaldehyde"],
+    "answer": "Hexanal (from lipid oxidation)",
+    "explanation": "Milk powder contains residual lipids that oxidize during storage, producing hexanal and other aldehydes responsible for a tallowy/cardboard stale flavour."
+  },
+  {
+    "id": 34,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "Stable isotope analysis (IRMS) is a powerful tool in food forensics. By analyzing 18O and 2H, one can determine the:",
+    "options": ["Geographical origin of the water used in a beverage", "Protein content", "Presence of bacteria", "Colour intensity"],
+    "answer": "Geographical origin of the water used in a beverage",
+    "explanation": "The isotopic composition of water varies globally based on latitude, altitude, and distance from the sea. This signature can be traced in beverages like wine or juice to verify origin."
+  },
+  {
+    "id": 35,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "During the staling of bread, what happens to the moisture distribution between the crumb and the crust?",
+    "options": ["Moisture migrates from the crumb to the crust", "Moisture migrates from the crust to the crumb", "Moisture completely evaporates", "Moisture remains perfectly uniform"],
+    "answer": "Moisture migrates from the crust to the crumb",
+    "explanation": "Actually, the crust (which is drier) absorbs moisture from the crumb initially, but over time, the crust becomes crisp again as moisture diffuses outward, while the crumb stales primarily due to starch retrogradation, not just drying out."
+  },
+  {
+    "id": 36,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "Which compound is a key indicator of 'warmed-over flavour' (WOF) in cooked meats upon storage?",
+    "options": ["Hexanal", "Diacetyl", "Limonene", "Acetaldehyde"],
+    "answer": "Hexanal",
+    "explanation": "Warmed-over flavour occurs due to the rapid oxidation of membrane phospholipids in cooked meat during refrigeration, producing hexanal and other aldehydes."
+  },
+  {
+    "id": 37,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "To study the formation of flavour compounds during the aging of wine without adding foreign substances, researchers can use:",
+    "options": ["Site-specific natural isotope fractionation (SNIF-NMR)", "Liquid nitrogen freezing", "UV radiation", "High-pressure homogenization"],
+    "answer": "Site-specific natural isotope fractionation (SNIF-NMR)",
+    "explanation": "SNIF-NMR analyzes the deuterium distribution in specific molecules (like ethanol) to authenticate origin and detect adulteration, based on natural isotopic variations."
+  },
+  {
+    "id": 38,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "The 'stale' flavour of potato chips is primarily due to the oxidation of which component?",
+    "options": ["Frying oils (lipids)", "Proteins", "Starch", "Vitamins"],
+    "answer": "Frying oils (lipids)",
+    "explanation": "Potato chips are susceptible to lipid oxidation of the frying oil, producing rancid off-flavours (like hexanal, nonanal, and 2,4-decadienal)."
+  },
+  {
+    "id": 39,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "In the context of stable isotopes, what does 'delta notation' (δ13C) represent?",
+    "options": ["The exact mass of the isotope", "The deviation of the isotope ratio from an international standard", "The radioactive decay rate", "The concentration of the isotope"],
+    "answer": "The deviation of the isotope ratio from an international standard",
+    "explanation": "δ13C (in parts per thousand, ‰) expresses the difference in the 13C/12C ratio between a sample and a standard (usually VPDB), used widely in food authentication."
+  },
+  {
+    "id": 40,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "Which enzyme is often used to produce specific volatile flavour compounds (like methyl ketones) from precursors during the ripening of blue cheese?",
+    "options": ["Lipase", "Protease", "Amylase", "Pectinase"],
+    "answer": "Lipase",
+    "explanation": "Lipases break down milk fat into free fatty acids, which are then converted to methyl ketones (like 2-heptanone) by the mold Penicillium roqueforti, giving blue cheese its signature flavor."
+  },
+  {
+    "id": 41,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "What role do antioxidants play in delaying flavour staling?",
+    "options": ["They neutralize free radicals and prevent lipid oxidation", "They kill bacteria", "They absorb moisture", "They increase the sweetness of the food"],
+    "answer": "They neutralize free radicals and prevent lipid oxidation",
+    "explanation": "Antioxidants (like BHA, BHT, or tocopherols) donate hydrogen to free radicals, terminating the oxidative chain reaction that leads to rancidity and staling."
+  },
+  {
+    "id": 42,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "The staling of fruit juices during storage is often accompanied by an increase in which compound, indicating degradation of vitamin C?",
+    "options": ["Furfural", "Acetaldehyde", "Limonene", "Diacetyl"],
+    "answer": "Furfural",
+    "explanation": "Furfural (and 5-HMF) is a degradation product of ascorbic acid and sugars in acidic environments, often used as a marker for thermal abuse or long-term storage of juices."
+  },
+  {
+    "id": 43,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "When using stable isotopes to study the enzymatic conversion of a precursor to a flavour compound, the technique is termed:",
+    "options": ["Isotopic labeling or tracer study", "Radiometric dating", "Mass spectrometry", "Chromatography"],
+    "answer": "Isotopic labeling or tracer study",
+    "explanation": "A labeled precursor (e.g., containing 13C) is fed to the system, and the product is analyzed to see if and where the label is incorporated, tracing the metabolic pathway."
+  },
+  {
+    "id": 44,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "The Maillard reaction can be suppressed to delay staling and browning by:",
+    "options": ["Controlling water activity (aw) and reducing temperature", "Increasing the pH to alkaline levels", "Adding more reducing sugars", "Increasing the temperature"],
+    "answer": "Controlling water activity (aw) and reducing temperature",
+    "explanation": "Maillard reactions occur fastest at intermediate moisture levels (aw 0.5-0.8) and high temperatures. Lowering temperature and controlling moisture slows the reaction."
+  },
+  {
+    "id": 45,
+    "section": "B - Staling & Stable Isotopes",
+    "question": "What is the primary volatile compound responsible for the 'hay-like' or 'musty' off-flavour in stale beer?",
+    "options": ["Trans-2-nonenal", "Ethyl acetate", "Isoamyl acetate", "Phenylethyl alcohol"],
+    "answer": "Trans-2-nonenal",
+    "explanation": "Trans-2-nonenal, produced by the oxidation of lipids, has an extremely low threshold and imparts a papery, cardboard, or hay-like stale flavour to beer."
+  },
+  {
+    "id": 46,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "In fermented dairy products like yogurt, the characteristic 'green apple' or 'pungent' flavour is primarily due to:",
+    "options": ["Acetaldehyde", "Diacetyl", "Acetoin", "Lactic acid"],
+    "answer": "Acetaldehyde",
+    "explanation": "Acetaldehyde is the primary flavour volatile in yogurt, produced by the conversion of lactose to pyruvate and then to acetaldehyde by lactic acid bacteria (e.g., Lactobacillus delbrueckii subsp. bulgaricus)."
+  },
+  {
+    "id": 47,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "The buttery flavour in butter, buttermilk, and certain cheeses is mainly attributed to:",
+    "options": ["Diacetyl", "Acetaldehyde", "Ethanol", "Pyrazine"],
+    "answer": "Diacetyl",
+    "explanation": "Diacetyl (2,3-butanedione) is a diketone produced by citrate-fermenting lactic acid bacteria, imparting a distinct buttery aroma."
+  },
+  {
+    "id": 48,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "In beer production, the 'butterscotch' off-flavour is caused by high levels of diacetyl. Which process is typically used to reduce diacetyl levels?",
+    "options": ["Diacetyl rest (raising the temperature during fermentation)", "Cold crashing immediately", "Adding more hops", "Filtering the beer"],
+    "answer": "Diacetyl rest (raising the temperature during fermentation)",
+    "explanation": "A diacetyl rest involves raising the temperature at the end of primary fermentation to encourage the yeast to reabsorb and reduce diacetyl to acetoin and 2,3-butanediol (which have much higher thresholds)."
+  },
+  {
+    "id": 49,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "The 'banana' or 'pear drop' aroma in young beers is primarily caused by which ester?",
+    "options": ["Isoamyl acetate", "Ethyl acetate", "Ethyl hexanoate", "Phenylethyl acetate"],
+    "answer": "Isoamyl acetate",
+    "explanation": "Isoamyl acetate is formed by the reaction of isoamyl alcohol and acetic acid (catalyzed by yeast enzymes) and gives a strong banana/pear-like aroma."
+  },
+  {
+    "id": 50,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "Which compound is a classic off-flavour in beer, giving a 'cooked sweet corn' or 'vegetable' note, produced by the breakdown of S-methylmethionine?",
+    "options": ["Dimethyl sulfide (DMS)", "Diacetyl", "Acetaldehyde", "Trans-2-nonenal"],
+    "answer": "Dimethyl sulfide (DMS)",
+    "explanation": "DMS is formed during kilning of malt from S-methylmethionine. High levels in the final beer are considered a defect (cooked corn note), though low levels are acceptable in some lagers."
+  },
+  {
+    "id": 51,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "In wine making, 'Malolactic Fermentation' (MLF) converts malic acid to lactic acid, and is primarily carried out by:",
+    "options": ["Lactic acid bacteria (e.g., Oenococcus oeni)", "Saccharomyces cerevisiae", "Acetic acid bacteria", "Brettanomyces"],
+    "answer": "Lactic acid bacteria (e.g., Oenococcus oeni)",
+    "explanation": "MLF is a secondary fermentation by Oenococcus oeni (and other LAB) that reduces acidity and produces buttery compounds (diacetyl) and other flavour changes in wine."
+  },
+  {
+    "id": 52,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "The 'barnyard' or 'medicinal' off-flavour in wine, often considered a flaw, is caused by the spoilage yeast:",
+    "options": ["Brettanomyces", "Saccharomyces", "Schizosaccharomyces", "Zygosaccharomyces"],
+    "answer": "Brettanomyces",
+    "explanation": "Brettanomyces (Brett) produces volatile phenols like 4-ethylphenol and 4-ethylguaiacol, giving smoky, barnyard, and medicinal notes."
+  },
+  {
+    "id": 53,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "Which volatile compound is responsible for the 'sulfury, rotten egg' off-flavour in beer and wine, often arising from yeast stress or improper fermentation?",
+    "options": ["Hydrogen sulfide (H2S)", "Sulfur dioxide (SO2)", "Methanethiol", "Dimethyl sulfide"],
+    "answer": "Hydrogen sulfide (H2S)",
+    "explanation": "H2S is produced by yeast during the reduction of sulfate during fermentation. High levels indicate yeast stress or nutrient deficiency and give a rotten egg smell."
+  },
+  {
+    "id": 54,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "In the maturation of wine, the 'esterification' process is important. Which of the following is a major ester produced that contributes to 'fruity' notes in aged wine?",
+    "options": ["Ethyl acetate", "Limonene", "Diacetyl", "Acetaldehyde"],
+    "answer": "Ethyl acetate",
+    "explanation": "Ethyl acetate (formed from acetic acid and ethanol) is the most abundant ester in wine. At low concentrations it adds fruity notes; at high concentrations it smells like nail polish remover."
+  },
+  {
+    "id": 55,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "Which amino acid in beer wort is a major precursor for the production of higher alcohols (fusel alcohols) by yeast?",
+    "options": ["All amino acids via the Ehrlich pathway", "Only Proline", "Only Glycine", "Only Cysteine"],
+    "answer": "All amino acids via the Ehrlich pathway",
+    "explanation": "The Ehrlich pathway involves the transamination and decarboxylation of amino acids by yeast to produce higher alcohols (like isoamyl alcohol from leucine)."
+  },
+  {
+    "id": 56,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "In Swiss cheese, the characteristic 'nutty, sweet' flavour is primarily produced by the activity of Propionibacterium species, which ferment lactate to:",
+    "options": ["Propionic acid and CO2", "Lactic acid", "Acetic acid", "Diacetyl"],
+    "answer": "Propionic acid and CO2",
+    "explanation": "Propionibacterium freudenreichii ferments lactic acid to propionic acid (nutty flavor) and carbon dioxide (which creates the characteristic holes or 'eyes' in the cheese)."
+  },
+  {
+    "id": 57,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "The 'fruity' esters in beer (like ethyl hexanoate) are primarily synthesized by yeast during fermentation through a reaction between:",
+    "options": ["Acyl-CoA and alcohols", "Amino acids and sugars", "Fatty acids and water", "Proteins and lipids"],
+    "answer": "Acyl-CoA and alcohols",
+    "explanation": "Alcohol acetyltransferases (ATF) in yeast catalyze the reaction between an alcohol (like ethanol) and an acyl-CoA (like hexanoyl-CoA) to form esters."
+  },
+  {
+    "id": 58,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "The sour taste of yogurt and other fermented dairy is primarily due to the production of which acid?",
+    "options": ["Lactic acid", "Citric acid", "Acetic acid", "Malic acid"],
+    "answer": "Lactic acid",
+    "explanation": "Lactic acid bacteria (LAB) ferment lactose to lactic acid, lowering the pH and causing the characteristic sour taste and thick texture."
+  },
+  {
+    "id": 59,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "What is 'Acetoin' in the context of flavour chemistry?",
+    "options": ["A precursor to diacetyl, with a mild buttery aroma", "The main ester in wine", "A pyrazine", "A sulfur compound"],
+    "answer": "A precursor to diacetyl, with a mild buttery aroma",
+    "explanation": "Acetoin (3-hydroxy-2-butanone) is an intermediate in the formation of diacetyl and is also a flavor compound with a buttery, creamy note, but much higher threshold than diacetyl."
+  },
+  {
+    "id": 60,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "The 'yeasty' or 'bready' flavour in some wines and beers is caused by:",
+    "options": ["Autolysis of yeast cells", "Addition of sugar", "High acidity", "Presence of wild molds"],
+    "answer": "Autolysis of yeast cells",
+    "explanation": "During aging on lees, yeast cells break down (autolyze), releasing intracellular compounds like amino acids, fatty acids, and mannoproteins, which impart yeasty, bready notes (e.g., Champagne)."
+  },
+  {
+    "id": 61,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "In the production of balsamic vinegar, the characteristic sweet and sour complex flavour is due to the fermentation of grape must by:",
+    "options": ["Yeasts and Acetic Acid Bacteria", "Lactic acid bacteria only", "Bacillus species", "Molds only"],
+    "answer": "Yeasts and Acetic Acid Bacteria",
+    "explanation": "First, yeasts ferment sugars to ethanol, and then Acetic Acid Bacteria (Acetobacter) oxidize the ethanol to acetic acid. Aging in wooden barrels adds complex flavors."
+  },
+  {
+    "id": 62,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "Which of the following microbial metabolites is responsible for the 'sweaty, cheesy' or 'goaty' odour in certain wines and cheeses?",
+    "options": ["Volatile fatty acids (e.g., butyric acid, caproic acid)", "Esters", "Pyrazines", "Terpenes"],
+    "answer": "Volatile fatty acids (e.g., butyric acid, caproic acid)",
+    "explanation": "Short-chain free fatty acids like butyric (sweaty), caproic (goaty), and caprylic acids are produced by lipolysis and contribute pungent notes at high concentrations."
+  },
+  {
+    "id": 63,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "During wine fermentation, the 'Ehrlich pathway' is responsible for the formation of:",
+    "options": ["Higher alcohols (fusel alcohols)", "Lactic acid", "Acetic acid", "Glucose"],
+    "answer": "Higher alcohols (fusel alcohols)",
+    "explanation": "Yeast uses the Ehrlich pathway to convert amino acids into higher alcohols (e.g., leucine to isoamyl alcohol), which are precursors to fruity esters."
+  },
+  {
+    "id": 64,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "The compound 'ethyl carbamate' (urethane) is a potential carcinogen found in some fermented foods and beverages. It is primarily formed by the reaction of ethanol with:",
+    "options": ["Urea or citrulline", "Lactic acid", "Acetic acid", "Glucose"],
+    "answer": "Urea or citrulline",
+    "explanation": "Ethyl carbamate forms when ethanol reacts with urea or citrulline (from yeast or lactic acid bacteria) during storage or processing. It is a concern in wines, sake, and stone-fruit brandies."
+  },
+  {
+    "id": 65,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "In the maturation of cheese, which biochemical process releases free fatty acids that contribute to the flavor, but can also lead to rancidity if uncontrolled?",
+    "options": ["Lipolysis", "Proteolysis", "Glycolysis", "Maillard reaction"],
+    "answer": "Lipolysis",
+    "explanation": "Lipolysis is the breakdown of milk fat (triglycerides) into free fatty acids by lipases. Moderate lipolysis is desirable in many cheeses, but excessive lipolysis causes rancidity."
+  },
+  {
+    "id": 66,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "The 'rose-like' aroma in certain wines (like Gewürztraminer) is mainly due to the presence of which terpene alcohol?",
+    "options": ["Geraniol", "Limonene", "Linalool", "Menthol"],
+    "answer": "Geraniol",
+    "explanation": "Geraniol, along with linalool and nerol, imparts floral, rose-like aromas to aromatic grape varieties. These are released from glycosidic precursors during fermentation."
+  },
+  {
+    "id": 67,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "The 'cidery' off-flavour in beer and wine is usually caused by the presence of:",
+    "options": ["Acetaldehyde", "Diacetyl", "DMS", "Ethyl acetate"],
+    "answer": "Acetaldehyde",
+    "explanation": "Acetaldehyde, an intermediate in ethanol fermentation, gives a green apple or cidery flavor. It is usually reduced to ethanol by yeast during a healthy fermentation, but can persist if the fermentation is rushed."
+  },
+  {
+    "id": 68,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "Which yeast species is commonly used as a starter culture for the fermentation of wine and beer, and is known for its high ethanol tolerance?",
+    "options": ["Saccharomyces cerevisiae", "Brettanomyces bruxellensis", "Candida tropicalis", "Pichia pastoris"],
+    "answer": "Saccharomyces cerevisiae",
+    "explanation": "S. cerevisiae (and S. pastorianus for lagers) is the primary fermentation yeast due to its efficient sugar conversion and high ethanol tolerance."
+  },
+  {
+    "id": 69,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "In kefir fermentation, the characteristic 'slight carbonation' and 'yeasty' flavor are due to the symbiotic relationship between lactic acid bacteria and:",
+    "options": ["Yeasts", "Molds", "Acetic acid bacteria", "Bacillus"],
+    "answer": "Yeasts",
+    "explanation": "Kefir grains contain both LAB and yeasts. The yeasts ferment sugars to ethanol and CO2, giving kefir its characteristic yeasty flavor and slight fizz."
+  },
+  {
+    "id": 70,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "The 'cooked vegetable' off-flavour in dairy products (like UHT milk) is often due to the release of which volatile sulfur compound?",
+    "options": ["Hydrogen sulfide", "Dimethyl sulfide", "Methanethiol", "All of the above"],
+    "answer": "All of the above",
+    "explanation": "UHT processing (high heat) causes the breakdown of sulfur-containing amino acids and thiamine, releasing H2S, DMS, and methanethiol, which contribute to the cooked/cabbage-like flavour."
+  },
+  {
+    "id": 71,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "In the fermentation of soy sauce, the characteristic savory 'umami' flavor is largely due to the breakdown of proteins into:",
+    "options": ["Glutamic acid and peptides", "Lactic acid", "Acetic acid", "Fatty acids"],
+    "answer": "Glutamic acid and peptides",
+    "explanation": "Proteases from Aspergillus (koji mold) break down soy proteins into amino acids, particularly glutamic acid, which provides the umami taste."
+  },
+  {
+    "id": 72,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "Which of the following is a characteristic volatile compound in 'Miso' and 'Soy Sauce' that provides a roasted/nutty note?",
+    "options": ["Methional", "Furaneol", "Pyrazine", "Limonene"],
+    "answer": "Methional",
+    "explanation": "Methional (from methionine degradation) contributes a cooked potato/savory note. Furaneol (caramel) and pyrazines (roasted) are also present."
+  },
+  {
+    "id": 73,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "The 'spoilage' of wine by acetic acid bacteria results in the production of:",
+    "options": ["Acetic acid (vinegar taste)", "Lactic acid", "Diacetyl", "Acetaldehyde"],
+    "answer": "Acetic acid (vinegar taste)",
+    "explanation": "Acetic acid bacteria oxidize ethanol to acetic acid in the presence of oxygen, causing wine to turn sour and smell like vinegar (volatile acidity)."
+  },
+  {
+    "id": 74,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "In the fermentation of cocoa beans, acetic acid bacteria are essential because they:",
+    "options": ["Oxidize ethanol to acetic acid, which helps kill the bean embryo and allows flavor precursors to develop", "Produce lactic acid for flavor", "Break down proteins into sugars", "Add color to the beans"],
+    "answer": "Oxidize ethanol to acetic acid, which helps kill the bean embryo and allows flavor precursors to develop",
+    "explanation": "Acetic acid bacteria oxidize the ethanol (produced by yeasts) into acetic acid. The acid penetrates the bean, killing the embryo and initiating the biochemical changes (proteolysis) that form flavor precursors."
+  },
+  {
+    "id": 75,
+    "section": "C - Fermented Dairy, Beer & Wine",
+    "question": "What is the role of 'Brettanomyces' in the production of certain Belgian Lambic beers?",
+    "options": ["It is a desirable spoilage yeast that contributes complex 'funky' and 'barnyard' flavors", "It causes fermentation to fail", "It produces a strong banana flavor", "It neutralizes the acids"],
+    "answer": "It is a desirable spoilage yeast that contributes complex 'funky' and 'barnyard' flavors",
+    "explanation": "While considered spoilage in most wines, Brettanomyces is intentionally used in some Belgian beers to produce complex, funky, earthy, and barnyard-like flavours."
+  },
+  {
+    "id": 76,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The characteristic flavour and aroma of honey is primarily determined by:",
+    "options": ["The floral source (nectar) from which it is made", "The type of bee species", "The temperature of the hive", "The color of the honey"],
+    "answer": "The floral source (nectar) from which it is made",
+    "explanation": "Honey's flavour is highly dependent on the nectar source. For example, eucalyptus honey has a distinct menthol/caramel note, while lavender honey is floral."
+  },
+  {
+    "id": 77,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The principal volatile compound responsible for the 'floral, fruity' aroma in many types of honey (such as citrus or acacia) is often:",
+    "options": ["Phenylacetaldehyde or Linalool", "Diacetyl", "Trans-2-nonenal", "Hexanal"],
+    "answer": "Phenylacetaldehyde or Linalool",
+    "explanation": "Phenylacetaldehyde imparts a rosy, honey-like aroma, while linalool provides a floral note. The specific profile depends on the nectar source."
+  },
+  {
+    "id": 78,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The formation of 'Hydroxymethylfurfural' (HMF) in honey is an indicator of:",
+    "options": ["Excessive heat treatment or long storage", "Adulteration with sugar syrup", "Microbial spoilage", "Freshness"],
+    "answer": "Excessive heat treatment or long storage",
+    "explanation": "HMF is a Maillard reaction product formed by the dehydration of sugars (especially fructose) under heat or prolonged storage. High HMF indicates heat damage or aging."
+  },
+  {
+    "id": 79,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "During the ripening of fruits like bananas and apples, the characteristic 'fruity' esters are formed by the action of which enzymes?",
+    "options": ["Alcohol acyltransferases (AAT)", "Lipoxygenases", "Amylases", "Proteases"],
+    "answer": "Alcohol acyltransferases (AAT)",
+    "explanation": "AAT enzymes catalyze the formation of esters from alcohols and acyl-CoAs during fruit ripening, producing the characteristic fruity aromas (e.g., isoamyl acetate in bananas)."
+  },
+  {
+    "id": 80,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The 'green, grassy' odour of unripe fruits is mainly due to C6 compounds like:",
+    "options": ["Hexanal and cis-3-hexenol", "Esters", "Lactones", "Terpenes"],
+    "answer": "Hexanal and cis-3-hexenol",
+    "explanation": "These C6 aldehydes and alcohols are produced via the lipoxygenase pathway and are responsible for the fresh, green, grassy notes of unripe fruit and leafy vegetables."
+  },
+  {
+    "id": 81,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The 'cooked' or 'jam-like' off-flavour in thermally processed fruit juices is caused by:",
+    "options": ["Maillard reactions and the formation of furans and furfural", "Enzymatic browning", "Lipid oxidation", "Microbial fermentation"],
+    "answer": "Maillard reactions and the formation of furans and furfural",
+    "explanation": "Heat processing of juices initiates Maillard browning and caramelization, producing furans and furfural, which impart a cooked or jam-like taste."
+  },
+  {
+    "id": 82,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "In the flavour chemistry of fruits, 'Lactones' (like gamma-decalactone) are most often associated with which aroma note?",
+    "options": ["Peach, coconut, and creamy notes", "Citrus notes", "Green notes", "Roasted notes"],
+    "answer": "Peach, coconut, and creamy notes",
+    "explanation": "Lactones are cyclic esters that contribute distinct fruity, coconut, and creamy notes to fruits like peaches, apricots, and coconuts."
+  },
+  {
+    "id": 83,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "Which process is used to preserve the fresh, volatile flavour of fruit juices without heat degradation?",
+    "options": ["Freeze concentration or cold pasteurization (HPP)", "Boiling", "Canning", "Spray drying"],
+    "answer": "Freeze concentration or cold pasteurization (HPP)",
+    "explanation": "High Pressure Processing (HPP) and freeze concentration avoid high temperatures, retaining heat-sensitive volatile flavour compounds (like esters and terpenes)."
+  },
+  {
+    "id": 84,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The 'sulfur' off-flavour in dried fruits (like dried apricots) is sometimes caused by:",
+    "options": ["Residual sulfur dioxide (SO2) used as a preservative", "Natural organic acids", "Microbial action", "Lipid oxidation"],
+    "answer": "Residual sulfur dioxide (SO2) used as a preservative",
+    "explanation": "Sulfur dioxide is used to prevent browning in dried fruits. If the residual level is too high, it can impart a pungent, irritating sulfurous odour."
+  },
+  {
+    "id": 85,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "Which volatile compound is the major contributor to the characteristic aroma of strawberries?",
+    "options": ["Furaneol (and its derivatives)", "Limonene", "Hexanal", "Menthol"],
+    "answer": "Furaneol (and its derivatives)",
+    "explanation": "Furaneol (4-hydroxy-2,5-dimethyl-3(2H)-furanone) is a key odorant in strawberries, providing a sweet, caramel-like, fruity aroma."
+  },
+  {
+    "id": 86,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The 'terpenes' found in citrus fruits are primarily concentrated in the:",
+    "options": ["Peel (flavedo)", "Juice sacs", "Seeds", "Central core"],
+    "answer": "Peel (flavedo)",
+    "explanation": "The oil glands in the outer colored layer of the peel (flavedo) are rich in terpenes like limonene, which give citrus its characteristic aroma."
+  },
+  {
+    "id": 87,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "What is the Maillard reaction product 'Sotolon' known for, often found in aged wines and certain spices?",
+    "options": ["A strong 'curry' or 'maple' aroma", "A buttery note", "A floral note", "A rotten egg note"],
+    "answer": "A strong 'curry' or 'maple' aroma",
+    "explanation": "Sotolon (3-hydroxy-4,5-dimethyl-2(5H)-furanone) is a very potent odorant with a curry-like or maple syrup aroma, found in aged wines (like Vin Jaune) and fenugreek."
+  },
+  {
+    "id": 88,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "In the processing of tea leaves, the conversion of catechins to theaflavins and thearubigins (which contribute to color and flavor) is primarily mediated by:",
+    "options": ["Polyphenol oxidase (PPO)", "Lipoxygenase", "Amylase", "Protease"],
+    "answer": "Polyphenol oxidase (PPO)",
+    "explanation": "During the 'fermentation' (oxidation) step of tea processing, PPO oxidizes catechins to form theaflavins (bright color) and thearubigins (mouthfeel and color)."
+  },
+  {
+    "id": 89,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The 'hay-like' or 'woody' off-flavour in stored fruit juices is typically due to the formation of:",
+    "options": ["Furfural", "Limonene degradation products", "Diacetyl", "Acetaldehyde"],
+    "answer": "Limonene degradation products",
+    "explanation": "Limonene in citrus juices can oxidize during storage to form off-flavours like alpha-terpineol (woody/pine) and carvone (spearminty)."
+  },
+  {
+    "id": 90,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The characteristic 'smoky' flavour in Lapsang Souchong tea or certain smoked cheeses is derived from the absorption of:",
+    "options": ["Phenols (e.g., guaiacol and syringol)", "Esters", "Aldehydes", "Terpenes"],
+    "answer": "Phenols (e.g., guaiacol and syringol)",
+    "explanation": "Smoke flavour is primarily due to volatile phenols like guaiacol, syringol, and cresols, which are absorbed by the food during smoking."
+  },
+  {
+    "id": 91,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "Which of the following is a precursor for the formation of 'methional' (cooked potato flavor) in heated foods?",
+    "options": ["Methionine", "Lysine", "Aspartic acid", "Glucose"],
+    "answer": "Methionine",
+    "explanation": "Methional is a Strecker aldehyde formed by the degradation of the sulfur-containing amino acid methionine."
+  },
+  {
+    "id": 92,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The 'raspberry ketone' (4-(4-hydroxyphenyl)butan-2-one), a key flavour compound in raspberries, is often produced industrially via:",
+    "options": ["Chemical synthesis", "Extraction from raspberries", "Microbial fermentation", "Enzymatic conversion"],
+    "answer": "Chemical synthesis",
+    "explanation": "While found naturally in raspberries, the vast majority of raspberry ketone used as a flavour is chemically synthesized due to cost and availability."
+  },
+  {
+    "id": 93,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "In the context of fruit flavour, what is 'aroma recovery'?",
+    "options": ["Capturing volatile flavours lost during concentration (e.g., evaporation) and adding them back", "Recovering fruits from waste", "Restoring colour to juice", "Filtering the juice"],
+    "answer": "Capturing volatile flavours lost during concentration (e.g., evaporation) and adding them back",
+    "explanation": "During juice concentration (like orange juice concentrate), volatile aromas are stripped off. These are captured (aroma recovery) and added back to the concentrate to restore fresh flavour."
+  },
+  {
+    "id": 94,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The 'beany' or 'green' off-flavour in stored fruit juices is primarily caused by the oxidation of:",
+    "options": ["Lipids (forming hexanal)", "Sugars", "Proteins", "Pectin"],
+    "answer": "Lipids (forming hexanal)",
+    "explanation": "Residual lipids in fruit juices can oxidize during storage, forming hexanal and other aldehydes that impart a stale, beany, or green off-flavour."
+  },
+  {
+    "id": 95,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "Which processing method is most likely to preserve the original volatile flavour profile of a fruit?",
+    "options": ["Freeze-drying", "Hot air drying", "Canning", "Pasteurization"],
+    "answer": "Freeze-drying",
+    "explanation": "Freeze-drying (lyophilization) removes water via sublimation at low temperatures and pressures, minimizing the loss or degradation of heat-sensitive volatile flavour compounds."
+  },
+  {
+    "id": 96,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The 'pungent' odour of mustard oil is due to the presence of which compound?",
+    "options": ["Allyl isothiocyanate", "Diacetyl", "Acetaldehyde", "Limonene"],
+    "answer": "Allyl isothiocyanate",
+    "explanation": "Allyl isothiocyanate is produced by the enzymatic breakdown of glucosinolates (sinigrin) when mustard seeds are crushed in the presence of water."
+  },
+  {
+    "id": 97,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "In the flavour of honey, the presence of 'Methyl syringate' is often associated with:",
+    "options": ["Linden (basswood) honey", "Eucalyptus honey", "Manuka honey", "Clover honey"],
+    "answer": "Linden (basswood) honey",
+    "explanation": "Methyl syringate is a significant volatile compound in Linden (basswood) honey, contributing to its distinctive fresh, minty, and spicy aroma."
+  },
+  {
+    "id": 98,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "In the context of flavour analysis, what does 'quantitative analysis' of flavour precursors involve?",
+    "options": ["Measuring the exact concentration of non-volatile compounds (like amino acids, sugars, or glycosides) that will form flavours", "Measuring the colour of the food", "Counting the number of volatile compounds", "Smelling the food"],
+    "answer": "Measuring the exact concentration of non-volatile compounds (like amino acids, sugars, or glycosides) that will form flavours",
+    "explanation": "Quantitative analysis of precursors involves techniques like HPLC or amino acid analyzers to measure the amounts of compounds that can be converted to flavour (e.g., measuring methionine to predict methional formation)."
+  },
+  {
+    "id": 99,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "The 'cork taint' off-flavour in wine, characterized by a musty, moldy smell, is primarily caused by:",
+    "options": ["2,4,6-Trichloroanisole (TCA)", "Diacetyl", "Brettanomyces", "Acetaldehyde"],
+    "answer": "2,4,6-Trichloroanisole (TCA)",
+    "explanation": "TCA is formed by the microbial methylation of chlorophenols (often from bleach used to sanitize corks or barrels). It has an extremely low threshold and imparts a musty, moldy flavour."
+  },
+  {
+    "id": 100,
+    "section": "D - Honey, Fruits & Processing",
+    "question": "Which of the following is a reason why stable isotope analysis is superior to simple chemical profiling for honey authentication?",
+    "options": ["Chemical profiles can be mimicked by adding synthetic or cheaper natural flavors, but isotope ratios are harder to fake", "It is cheaper", "It is faster", "It requires less equipment"],
+    "answer": "Chemical profiles can be mimicked by adding synthetic or cheaper natural flavors, but isotope ratios are harder to fake",
+    "explanation": "Adulterators can add sugar syrups or synthetic volatiles to honey. However, the stable isotope ratio (e.g., δ13C) of the sugars will reveal if they came from a C4 plant (like corn or cane sugar) rather than a C3 plant (nectar source)."
+  }
+]
