@@ -5,20 +5,23 @@ import pandas as pd
 import os
 import streamlit.components.v1 as components
 
-# --- TITLE UPDATE YAHAN HAI ---
 st.set_page_config(page_title="Flavour Chemistry Quiz - Dr. Sonali Parekh", page_icon="🧪", layout="centered")
 
-# ANTI-CHEATING JS
+# --- 100% WORKING ANTI-CHEATING (TAB SWITCH) ---
+# Yeh script direct browser ke submit button ko dhoond kar click karegi
 components.html(
     """
     <script>
     var doc = window.parent.document;
     doc.addEventListener("visibilitychange", function() {
         if (doc.hidden) {
-            var submitBtns = doc.querySelectorAll('button[kind="primaryFormSubmit"]');
-            if (submitBtns.length > 0) {
-                submitBtns[0].click();
-                alert("Warning: You switched tabs! Your quiz has been auto-submitted.");
+            // Tab change hote hi button dhoondo aur click karo
+            var buttons = doc.querySelectorAll('button');
+            for (var i = 0; i < buttons.length; i++) {
+                if (buttons[i].innerText.includes("Submit Quiz")) {
+                    buttons[i].click();
+                    break;
+                }
             }
         }
     });
@@ -48,7 +51,7 @@ if "student_name" not in st.session_state:
 with st.sidebar:
     st.header("🔐 Admin Login")
     admin_pass = st.text_input("Enter Admin Password", type="password")
-    if admin_pass == "admin123":  # Password yahan change karein
+    if admin_pass == "admin123": 
         st.success("Welcome Admin!")
         if os.path.exists("results.csv"):
             df = pd.read_csv("results.csv")
@@ -68,20 +71,21 @@ with st.sidebar:
 st.title("🧪 Flavour Chemistry & Biotechnology Quiz")
 st.markdown("### By Dr. Sonali Parekh")
 st.markdown(f"**Total Questions:** {len(questions)} | **Time Limit:** 60 minutes")
-st.warning("⚠️ **ANTI-CHEATING ENABLED:** Do not switch tabs or minimize the window, or your quiz will be auto-submitted!")
 
 if not st.session_state.submitted:
+    st.warning("⚠️ **ANTI-CHEATING ENABLED:** Do not switch tabs or minimize the window, or your quiz will be auto-submitted!")
+    
+    # Timer
     elapsed = int(time.time() - st.session_state.start_time)
-    remaining = max(0, 3600 - elapsed) # 60 mins
+    remaining = max(0, 3600 - elapsed)
     mins, secs = divmod(remaining, 60)
     st.info(f"⏱️ Time remaining: **{mins:02d}:{secs:02d}**")
     if remaining == 0:
         st.session_state.submitted = True
         st.rerun()
 
-st.markdown("---")
+    st.markdown("---")
 
-if not st.session_state.submitted:
     with st.form("quiz_form"):
         st.session_state.student_name = st.text_input("Enter your Full Name / Roll No. (Required):")
         
@@ -106,6 +110,7 @@ if not st.session_state.submitted:
             else:
                 st.session_state.submitted = True
                 st.rerun()
+
 else:
     correct_count = 0
     wrong_count = 0
